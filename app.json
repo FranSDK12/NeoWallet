@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "NeoWallet",
+    "slug": "NeoWallet",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/NeoWallet.png",
+    "userInterfaceStyle": "light",
+
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#00C853"
+    },
+
+    "ios": {
+      "supportsTablet": true
+    },
+
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/NeoWallet.png",
+        "backgroundColor": "#00C853"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.frans12.neowallet"
+    },
+
+    "web": {
+      "favicon": "./assets/NeoWallet.png"
+    },
+
+    "plugins": [
+      "expo-image"
+    ],
+
+    "extra": {
+      "eas": {
+        "projectId": "7c651e18-db23-4109-ae6f-ebe277d821a6"
+      }
+    }
+  }
+}
